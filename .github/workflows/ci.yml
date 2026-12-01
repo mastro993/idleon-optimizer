@@ -122,7 +122,7 @@ jobs:
           toolchain: 1.100.0
           components: clippy, rustfmt
       - if: needs.changes.outputs.rust == 'true' && matrix.nextest
-        uses: taiki-e/install-action@4a76afe23f9e08d2d9550fb56e556444e8611d21 # v2
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2
         with:
           tool: nextest
       # Clippy keeps check metadata and tests keep `test`-profile libraries, so
